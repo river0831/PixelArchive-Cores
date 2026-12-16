@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "coreId": "mesen",
+  "displayName": "Mesen",
+  "version": "db07fcfc",
+  "publishedAt": "2026-12-16T01:41:57Z",
+  "sourceUrl": "https://github.com/libretro/Mesen/tree/db07fcfce64cb09e95b4c61bff39d94c457eeddb",
+  "license": "GPL-3.0",
+  "licenseUrl": "https://github.com/libretro/Mesen/blob/db07fcfce64cb09e95b4c61bff39d94c457eeddb/LICENSE",
+  "artifacts": [{
+    "platform": "macos", "architecture": "arm64", "minimumOsVersion": "11.0",
+    "url": "https://github.com/river0831/PixelArchive-Cores/releases/download/cores-dev-2026-12-15.1/mesen_libretro.dylib",
+    "fileName": "mesen_libretro.dylib", "compression": "none", "size": 3124168,
+    "sha256": "8ba6bbd5d1501d1fe2e089712dc698fa6091dbae86294a0e1f24f44aaf398d7b"
+  }]
+}
