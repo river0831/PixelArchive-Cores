@@ -1,16 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schema": 1,
   "coreId": "nestopia",
   "displayName": "Nestopia UE",
-  "version": "42058b8d",
+  "libretroApi": 1,
+  "revision": "42058b8d0dd3f1cad84dce3ada9cc42724b57e69",
+  "stateCompatibility": "42058b8d0dd3f1cad84dce3ada9cc42724b57e69",
   "publishedAt": "2026-12-16T01:41:57Z",
   "sourceUrl": "https://github.com/libretro/nestopia/tree/42058b8d0dd3f1cad84dce3ada9cc42724b57e69",
   "license": "GPL-2.0",
   "licenseUrl": "https://github.com/libretro/nestopia/blob/42058b8d0dd3f1cad84dce3ada9cc42724b57e69/COPYING",
+  "recommended": true,
+  "withdrawn": false,
   "artifacts": [{
-    "platform": "macos", "architecture": "arm64", "minimumOsVersion": "11.0",
+    "os": "macos", "architecture": "arm64", "minimumOs": "11.0",
     "url": "https://github.com/river0831/PixelArchive-Cores/releases/download/cores-dev-2026-12-15.1/nestopia_libretro.dylib",
-    "fileName": "nestopia_libretro.dylib", "compression": "none", "size": 6082664,
+    "libraryName": "nestopia_libretro.dylib", "compression": "none", "size": 6082664,
     "sha256": "21db37a934f9df075f343aee3d18a2fb3aba4892f0a559a00a27bab4960c77b1"
   }]
 }

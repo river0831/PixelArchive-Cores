@@ -1,16 +1,20 @@
 {
-  "schemaVersion": 1,
+  "schema": 1,
   "coreId": "fceumm",
   "displayName": "FCEUmm",
-  "version": "fb919fb6",
+  "libretroApi": 1,
+  "revision": "fb919fb6fa881aaa6279b765d480220579e5c606",
+  "stateCompatibility": "fb919fb6fa881aaa6279b765d480220579e5c606",
   "publishedAt": "2026-12-16T01:41:57Z",
   "sourceUrl": "https://github.com/libretro/libretro-fceumm/tree/fb919fb6fa881aaa6279b765d480220579e5c606",
   "license": "GPL-2.0",
   "licenseUrl": "https://github.com/libretro/libretro-fceumm/blob/fb919fb6fa881aaa6279b765d480220579e5c606/COPYING",
+  "recommended": true,
+  "withdrawn": false,
   "artifacts": [{
-    "platform": "macos", "architecture": "arm64", "minimumOsVersion": "11.0",
+    "os": "macos", "architecture": "arm64", "minimumOs": "11.0",
     "url": "https://github.com/river0831/PixelArchive-Cores/releases/download/cores-dev-2026-12-15.1/fceumm_libretro.dylib",
-    "fileName": "fceumm_libretro.dylib", "compression": "none", "size": 4234008,
+    "libraryName": "fceumm_libretro.dylib", "compression": "none", "size": 4234008,
     "sha256": "d8acc299e149bb43b4199a829638512d81b69b178780c1eedbbf310f8e4399cd"
   }]
 }
